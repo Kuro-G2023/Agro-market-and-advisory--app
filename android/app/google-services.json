@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820823879282",
+    "project_id": "agro-market-and-advisory-app",
+    "storage_bucket": "agro-market-and-advisory-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820823879282:android:2b7aec820e93720ce15ceb",
+        "android_client_info": {
+          "package_name": "com.example.agromarket_advisory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDrtLDcrrwunaY3ToN7CfK7ybsWZ_WE5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
